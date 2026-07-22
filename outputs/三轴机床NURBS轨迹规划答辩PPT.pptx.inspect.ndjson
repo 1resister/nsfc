@@ -1,0 +1,225 @@
+{"kind":"deck","id":"pr/ywyds7","name":"Deck"}
+{"kind":"layout","layoutId":"fa2997f5-e0b5-4425-b2ac-cc0451679797","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"6108422a-9a6d-4d72-8d7f-22c59afd4876","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/x7acjl","slide":1,"title":"硕士答辩","textShapes":8}
+{"kind":"textbox","id":"sh/72hkfqtw","slide":1,"text":"硕士答辩","textPreview":"硕士答辩","textChars":4,"textLines":1,"bbox":[72,54,220,30]}
+{"kind":"textbox","id":"sh/83q1ovah","slide":1,"text":"三轴机床 NURBS 轨迹规划与\nNSGA-II 多目标优化系统","textPreview":"三轴机床 NURBS 轨迹规划与 | NSGA-II 多目标优化系统","textChars":32,"textLines":2,"bbox":[72,142,780,172]}
+{"kind":"textbox","id":"sh/94z2h0bm","slide":1,"text":"从离散路径点出发，实现轨迹光顺、速度规划、约束校核与 Pareto 解选择","textPreview":"从离散路径点出发，实现轨迹光顺、速度规划、约束校核与 Pareto 解选择","textChars":37,"textLines":1,"bbox":[76,330,760,70]}
+{"kind":"shape","id":"sh/ydojilsz","slide":1,"bbox":[880,110,300,420]}
+{"kind":"textbox","id":"sh/zexkbqtk","slide":1,"text":"核心关键词","textPreview":"核心关键词","textChars":5,"textLines":1,"bbox":[910,145,220,30]}
+{"kind":"textbox","id":"sh/kf61kva5","slide":1,"text":"NURBS 全局光顺\n七次多项式速度规划\nForward / Backward 速度前瞻\nNSGA-II Pareto 优化\n轮廓误差约束","textPreview":"NURBS 全局光顺 | 七次多项式速度规划 | Forward / Backward 速度前瞻 | NSGA-II Pareto 优化 | 轮廓误差约束","textChars":69,"textLines":5,"bbox":[910,205,230,230]}
+{"kind":"textbox","id":"sh/l0z2d0bq","slide":1,"text":"MATLAB R2023a+ 兼容","textPreview":"MATLAB R2023a+ 兼容","textChars":17,"textLines":1,"bbox":[910,462,230,30]}
+{"kind":"textbox","id":"sh/a9oje1s3","slide":1,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/baxk76to","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/x7acjl","slide":1,"text":""}
+{"kind":"slide","id":"sl/m48nlc","slide":2,"title":"研究背景","textShapes":12}
+{"kind":"textbox","id":"sh/s3m5sbeh","slide":2,"text":"研究背景","textPreview":"研究背景","textChars":4,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/r2d4z6xw","slide":2,"text":"研究问题：离散路径需要同时满足精度、效率与平稳性","textPreview":"研究问题：离散路径需要同时满足精度、效率与平稳性","textChars":24,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/614nq1wb","slide":2,"bbox":[72,142,1136,1.5]}
+{"kind":"textbox","id":"sh/18fm5gfy","slide":2,"text":"三轴机床加工轨迹通常由离散点给出。直接插补会产生速度突变、曲率不连续和加工冲击；过度光顺又会带来轮廓误差。","textPreview":"三轴机床加工轨迹通常由离散点给出。直接插补会产生速度突变、曲率不连续和加工冲击；过度光顺又会带来轮廓误差。","textChars":53,"textLines":1,"bbox":[72,175,1040,70]}
+{"kind":"shape","id":"sh/g765wbet","slide":2,"bbox":[84,300,310,120]}
+{"kind":"textbox","id":"sh/f6x436x8","slide":2,"text":"min Time","textPreview":"min Time","textChars":8,"textLines":1,"bbox":[108,318,262,46]}
+{"kind":"textbox","id":"sh/e54nulwn","slide":2,"text":"目标一：加工效率","textPreview":"目标一：加工效率","textChars":8,"textLines":1,"bbox":[108,372,262,30]}
+{"kind":"shape","id":"sh/hcbmtwfu","slide":2,"bbox":[485,300,310,120]}
+{"kind":"textbox","id":"sh/wb2lkre9","slide":2,"text":"min Error","textPreview":"min Error","textChars":9,"textLines":1,"bbox":[509,318,262,46]}
+{"kind":"textbox","id":"sh/at8zm9s3","slide":2,"text":"目标二：轨迹精度","textPreview":"目标二：轨迹精度","textChars":8,"textLines":1,"bbox":[509,372,262,30]}
+{"kind":"shape","id":"sh/vuh0fe98","slide":2,"bbox":[886,300,310,120]}
+{"kind":"textbox","id":"sh/wvqhojat","slide":2,"text":"min Vibration","textPreview":"min Vibration","textChars":13,"textLines":1,"bbox":[910,318,262,46]}
+{"kind":"textbox","id":"sh/xwzihore","slide":2,"text":"目标三：运动平稳性","textPreview":"目标三：运动平稳性","textChars":9,"textLines":1,"bbox":[910,372,262,30]}
+{"kind":"textbox","id":"sh/ix8jqtsz","slide":2,"text":"本课题的关键矛盾不是单一速度最大化，而是在误差约束下寻找时间、误差、振动之间的可选折中解。","textPreview":"本课题的关键矛盾不是单一速度最大化，而是在误差约束下寻找时间、误差、振动之间的可选折中解。","textChars":45,"textLines":1,"bbox":[94,485,1060,60]}
+{"kind":"textbox","id":"sh/jy10jy9k","slide":2,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/kza1s3a5","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/m48nlc","slide":2,"text":""}
+{"kind":"slide","id":"sl/g0uvqw","slide":3,"title":"系统重构","textShapes":9}
+{"kind":"textbox","id":"sh/adgrelgf","slide":3,"text":"系统重构","textPreview":"系统重构","textChars":4,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/x07q9gz6","slide":3,"text":"系统从机器人关节规划重构为三轴机床 XYZ 轨迹规划","textPreview":"系统从机器人关节规划重构为三轴机床 XYZ 轨迹规划","textChars":26,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/cfy9gbyl","slide":3,"bbox":[72,142,1136,1.5]}
+{"kind":"shape","id":"sh/na5836h4","slide":3,"bbox":[90,205,450,270]}
+{"kind":"textbox","id":"sh/29wra1gj","slide":3,"text":"原系统","textPreview":"原系统","textChars":3,"textLines":1,"bbox":[120,230,120,34]}
+{"kind":"textbox","id":"sh/pc7q5gzu","slide":3,"text":"• NURBS 末端轨迹\n• SR5 逆运动学\n• 关节速度/加速度/跃度\n• 时间、能耗、Jerk 优化","textPreview":"• NURBS 末端轨迹 | • SR5 逆运动学 | • 关节速度/加速度/跃度 | • 时间、能耗、Jerk 优化","textChars":53,"textLines":4,"bbox":[120,288,350,135]}
+{"kind":"shape","id":"sh/oby9cbyp","slide":3,"bbox":[740,205,450,270]}
+{"kind":"textbox","id":"sh/769sfqh8","slide":3,"text":"新系统","textPreview":"新系统","textChars":3,"textLines":1,"bbox":[770,230,120,34]}
+{"kind":"textbox","id":"sh/m50rm5gn","slide":3,"text":"• CSV 三维离散点\n• NURBS 全局光顺\n• XYZ 速度/加速度/跃度\n• 时间、误差、振动优化","textPreview":"• CSV 三维离散点 | • NURBS 全局光顺 | • XYZ 速度/加速度/跃度 | • 时间、误差、振动优化","textChars":53,"textLines":4,"bbox":[770,288,350,135]}
+{"kind":"shape","id":"sh/07alkned","slide":3,"bbox":[560,340,160,0]}
+{"kind":"textbox","id":"sh/183mdsvy","slide":3,"text":"保留 NSGA-II 与 NURBS 核心，删除 SR5、DH、逆运动学和关节空间输出。","textPreview":"保留 NSGA-II 与 NURBS 核心，删除 SR5、DH、逆运动学和关节空间输出。","textChars":44,"textLines":1,"bbox":[120,530,980,44]}
+{"kind":"textbox","id":"sh/e5s3idw7","slide":3,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/f614bids","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/g0uvqw","slide":3,"text":""}
+{"kind":"slide","id":"sl/1phtmb","slide":4,"title":"技术路线","textShapes":14}
+{"kind":"textbox","id":"sh/o765sfe9","slide":4,"text":"技术路线","textPreview":"技术路线","textChars":4,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/n6xozado","slide":4,"text":"完整流程把路径生成、速度规划和多目标优化解耦","textPreview":"完整流程把路径生成、速度规划和多目标优化解耦","textChars":22,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/254nq5w3","slide":4,"bbox":[72,142,1136,1.5]}
+{"kind":"shape","id":"sh/xwf65kvq","slide":4,"bbox":[74,250,130,86]}
+{"kind":"textbox","id":"sh/cb65wfel","slide":4,"text":"CSV离散点","textPreview":"CSV离散点","textChars":6,"textLines":1,"bbox":[88,278,102,30]}
+{"kind":"shape","id":"sh/baxo3ad0","slide":4,"bbox":[206,293,10,0]}
+{"kind":"shape","id":"sh/a9onu5wf","slide":4,"bbox":[220,250,130,86]}
+{"kind":"textbox","id":"sh/l0z69kv2","slide":4,"text":"NURBS光顺","textPreview":"NURBS光顺","textChars":7,"textLines":1,"bbox":[234,278,102,30]}
+{"kind":"shape","id":"sh/kzq50zeh","slide":4,"bbox":[352,293,10,0]}
+{"kind":"shape","id":"sh/e58rut8r","slide":4,"bbox":[366,250,130,86]}
+{"kind":"textbox","id":"sh/z6hs3ypc","slide":4,"text":"弧长采样","textPreview":"弧长采样","textChars":4,"textLines":1,"bbox":[380,278,102,30]}
+{"kind":"shape","id":"sh/07q9w3qx","slide":4,"bbox":[498,293,10,0]}
+{"kind":"shape","id":"sh/18za587i","slide":4,"bbox":[512,250,130,86]}
+{"kind":"textbox","id":"sh/mt8ryd8n","slide":4,"text":"曲率计算","textPreview":"曲率计算","textChars":4,"textLines":1,"bbox":[526,278,102,30]}
+{"kind":"shape","id":"sh/nuhs7ip8","slide":4,"bbox":[644,293,10,0]}
+{"kind":"shape","id":"sh/ovq903qt","slide":4,"bbox":[658,250,130,86]}
+{"kind":"textbox","id":"sh/9wja987e","slide":4,"text":"速度前瞻","textPreview":"速度前瞻","textChars":4,"textLines":1,"bbox":[672,278,102,30]}
+{"kind":"shape","id":"sh/2dorm98j","slide":4,"bbox":[790,293,10,0]}
+{"kind":"shape","id":"sh/3yx8ve94","slide":4,"bbox":[804,250,130,86]}
+{"kind":"textbox","id":"sh/769g7qlk","slide":4,"text":"七次规划","textPreview":"七次规划","textChars":4,"textLines":1,"bbox":[818,278,102,30]}
+{"kind":"shape","id":"sh/m50felkz","slide":4,"bbox":[936,293,10,0]}
+{"kind":"shape","id":"sh/9sby9gjq","slide":4,"bbox":[950,250,130,86]}
+{"kind":"textbox","id":"sh/87ixgb25","slide":4,"text":"XYZ分解","textPreview":"XYZ分解","textChars":5,"textLines":1,"bbox":[964,278,102,30]}
+{"kind":"shape","id":"sh/z29g36lo","slide":4,"bbox":[1082,293,10,0]}
+{"kind":"shape","id":"sh/y10fa1k3","slide":4,"bbox":[1096,250,130,86]}
+{"kind":"textbox","id":"sh/l4ry5g3e","slide":4,"text":"NSGA-II","textPreview":"NSGA-II","textChars":7,"textLines":1,"bbox":[1110,278,102,30]}
+{"kind":"textbox","id":"sh/k3ixcb29","slide":4,"text":"每个模块均封装为独立 MATLAB 函数，主程序只负责配置、调度和结果导出。","textPreview":"每个模块均封装为独立 MATLAB 函数，主程序只负责配置、调度和结果导出。","textChars":38,"textLines":1,"bbox":[100,405,980,40]}
+{"kind":"textbox","id":"sh/3ytgfa1s","slide":4,"text":"解耦后的结构便于替换速度规划策略、调整约束参数，也便于把 Pareto 前沿解导出给后续工艺选择。","textPreview":"解耦后的结构便于替换速度规划策略、调整约束参数，也便于把 Pareto 前沿解导出给后续工艺选择。","textChars":49,"textLines":1,"bbox":[100,465,980,58]}
+{"kind":"textbox","id":"sh/ixkfm5k7","slide":4,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/03edg7ip","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/1phtmb","slide":4,"text":""}
+{"kind":"slide","id":"sl/5oocp2","slide":5,"title":"轨迹光顺","textShapes":9}
+{"kind":"textbox","id":"sh/2x8butgv","slide":5,"text":"轨迹光顺","textPreview":"轨迹光顺","textChars":4,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/pkju58f6","slide":5,"text":"五次 NURBS 用于把离散点转换为连续光顺轨迹","textPreview":"五次 NURBS 用于把离散点转换为连续光顺轨迹","textChars":24,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/4zatw3yl","slide":5,"bbox":[72,142,1136,1.5]}
+{"kind":"shape","id":"sh/fuhczyx4","slide":5,"bbox":[82,190,520,335]}
+{"kind":"textbox","id":"sh/ut8bqtgj","slide":5,"text":"输入与输出","textPreview":"输入与输出","textChars":5,"textLines":1,"bbox":[112,220,220,34]}
+{"kind":"textbox","id":"sh/hwzu1ofa","slide":5,"text":"• 输入：CSV 三列 X/Y/Z 离散点\n• 控制点：按弦长参数自动重采样\n• 权重：由 NSGA-II 染色体优化\n• 输出：smooth_path、curve、u","textPreview":"• 输入：CSV 三列 X/Y/Z 离散点 | • 控制点：按弦长参数自动重采样 | • 权重：由 NSGA-II 染色体优化 | • 输出：smooth_path、curve、u","textChars":84,"textLines":4,"bbox":[112,280,405,170]}
+{"kind":"shape","id":"sh/gvqtsjyp","slide":5,"bbox":[690,190,420,335]}
+{"kind":"textbox","id":"sh/7qhcvex8","slide":5,"text":"数学表达","textPreview":"数学表达","textChars":4,"textLines":1,"bbox":[720,220,220,34]}
+{"kind":"textbox","id":"sh/6pobm9gn","slide":5,"text":"P(u)=Σ Rᵢ,ₚ(u) Pᵢ\n\nRᵢ,ₚ(u)= wᵢNᵢ,ₚ(u) / ΣwⱼNⱼ,ₚ(u)","textPreview":"P(u)=Σ Rᵢ,ₚ(u) Pᵢ |  | Rᵢ,ₚ(u)= wᵢNᵢ,ₚ(u) / ΣwⱼNⱼ,ₚ(u)","textChars":50,"textLines":3,"bbox":[720,295,340,120]}
+{"kind":"textbox","id":"sh/szml4fqp","slide":5,"text":"五次曲线提供更高阶连续性，为后续曲率和速度约束计算提供稳定几何基础。","textPreview":"五次曲线提供更高阶连续性，为后续曲率和速度约束计算提供稳定几何基础。","textChars":34,"textLines":1,"bbox":[720,455,360,52]}
+{"kind":"textbox","id":"sh/t0v2d07a","slide":5,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/6xk3258j","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/5oocp2","slide":5,"text":""}
+{"kind":"slide","id":"sl/lv82ua","slide":6,"title":"几何约束","textShapes":10}
+{"kind":"textbox","id":"sh/o7mtovml","slide":6,"text":"几何约束","textPreview":"几何约束","textChars":4,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/n6dsvql0","slide":6,"text":"弧长重参数化让速度规划建立在真实路径长度上","textPreview":"弧长重参数化让速度规划建立在真实路径长度上","textChars":21,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/2lkrml4v","slide":6,"bbox":[72,142,1136,1.5]}
+{"kind":"textbox","id":"sh/1kbatg3a","slide":6,"text":"NURBS 参数 u 并不等价于加工距离，因此系统先建立 u→S 与 S→u 映射，再进行等弧长采样。","textPreview":"NURBS 参数 u 并不等价于加工距离，因此系统先建立 u→S 与 S→u 映射，再进行等弧长采样。","textChars":51,"textLines":1,"bbox":[86,176,1030,55]}
+{"kind":"shape","id":"sh/0j290bmp","slide":6,"bbox":[96,285,450,150]}
+{"kind":"textbox","id":"sh/fitsr6l4","slide":6,"text":"曲率计算","textPreview":"曲率计算","textChars":4,"textLines":1,"bbox":[126,310,180,30]}
+{"kind":"textbox","id":"sh/ehkryl4j","slide":6,"text":"κ = |r′ × r″| / |r′|³","textPreview":"κ = |r′ × r″| / |r′|³","textChars":21,"textLines":1,"bbox":[126,365,330,42]}
+{"kind":"shape","id":"sh/lgfa5k3e","slide":6,"bbox":[704,285,450,150]}
+{"kind":"textbox","id":"sh/kf6twfmt","slide":6,"text":"曲率速度约束","textPreview":"曲率速度约束","textChars":6,"textLines":1,"bbox":[734,310,220,30]}
+{"kind":"textbox","id":"sh/6dkzit83","slide":6,"text":"Vc = sqrt(Acmax / κ)","textPreview":"Vc = sqrt(Acmax / κ)","textChars":20,"textLines":1,"bbox":[734,365,330,42]}
+{"kind":"textbox","id":"sh/7et0bypo","slide":6,"text":"曲率越大，允许路径速度越低；这使速度规划能主动避开高曲率处的法向加速度超限。","textPreview":"曲率越大，允许路径速度越低；这使速度规划能主动避开高曲率处的法向加速度超限。","textChars":38,"textLines":1,"bbox":[120,500,980,48]}
+{"kind":"textbox","id":"sh/sf2hk3q9","slide":6,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/t0bid87u","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/lv82ua","slide":6,"text":""}
+{"kind":"slide","id":"sl/zj6hxd","slide":7,"title":"速度规划","textShapes":15}
+{"kind":"textbox","id":"sh/gz21on25","slide":7,"text":"速度规划","textPreview":"速度规划","textChars":4,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/fyt0vilk","slide":7,"text":"速度规划同时考虑全局上限、轴向上限和动态边界","textPreview":"速度规划同时考虑全局上限、轴向上限和动态边界","textChars":22,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/edkjmdkz","slide":7,"bbox":[72,142,1136,1.5]}
+{"kind":"shape","id":"sh/p4vi1s3m","slide":7,"bbox":[110,180,290,50]}
+{"kind":"shape","id":"sh/o3m1s721","slide":7,"bbox":[400,180,660,50]}
+{"kind":"textbox","id":"sh/32t0z2lw","slide":7,"text":"路径速度","textPreview":"路径速度","textChars":4,"textLines":1,"bbox":[132,193,240,24]}
+{"kind":"textbox","id":"sh/21kjqxkb","slide":7,"text":"V ≤ Vmax","textPreview":"V ≤ Vmax","textChars":8,"textLines":1,"bbox":[425,193,590,24]}
+{"kind":"shape","id":"sh/d8v25c3y","slide":7,"bbox":[110,252,290,50]}
+{"kind":"shape","id":"sh/c7m1w72d","slide":7,"bbox":[400,252,660,50]}
+{"kind":"textbox","id":"sh/a90na1wv","slide":7,"text":"三轴速度","textPreview":"三轴速度","textChars":4,"textLines":1,"bbox":[132,265,240,24]}
+{"kind":"textbox","id":"sh/ba9ojmxg","slide":7,"text":"|Vx|, |Vy|, |Vz| ≤ xyz_vmax","textPreview":"|Vx|, |Vy|, |Vz| ≤ xyz_vmax","textChars":27,"textLines":1,"bbox":[425,265,590,24]}
+{"kind":"shape","id":"sh/cbi5cre1","slide":7,"bbox":[110,324,290,50]}
+{"kind":"shape","id":"sh/xwr6lwfm","slide":7,"bbox":[400,324,660,50]}
+{"kind":"textbox","id":"sh/yx0ne1w7","slide":7,"text":"加速度","textPreview":"加速度","textChars":3,"textLines":1,"bbox":[132,337,240,24]}
+{"kind":"textbox","id":"sh/jy9on6xs","slide":7,"text":"|A| ≤ Amax","textPreview":"|A| ≤ Amax","textChars":10,"textLines":1,"bbox":[425,337,590,24]}
+{"kind":"shape","id":"sh/kzi5gbex","slide":7,"bbox":[110,396,290,50]}
+{"kind":"shape","id":"sh/l0r6pgfi","slide":7,"bbox":[400,396,660,50]}
+{"kind":"textbox","id":"sh/e1wn2hwn","slide":7,"text":"跃度","textPreview":"跃度","textChars":2,"textLines":1,"bbox":[132,409,240,24]}
+{"kind":"textbox","id":"sh/f2p4b2x8","slide":7,"text":"|J| ≤ Jmax","textPreview":"|J| ≤ Jmax","textChars":10,"textLines":1,"bbox":[425,409,590,24]}
+{"kind":"shape","id":"sh/36lkjid0","slide":7,"bbox":[110,468,290,50]}
+{"kind":"shape","id":"sh/ilcjadcf","slide":7,"bbox":[400,468,660,50]}
+{"kind":"textbox","id":"sh/5832l8v6","slide":7,"text":"曲率约束","textPreview":"曲率约束","textChars":4,"textLines":1,"bbox":[132,481,240,24]}
+{"kind":"textbox","id":"sh/47ulc3ul","slide":7,"text":"V ≤ sqrt(Acmax / κ)","textPreview":"V ≤ sqrt(Acmax / κ)","textChars":19,"textLines":1,"bbox":[425,481,590,24]}
+{"kind":"textbox","id":"sh/vilkfyd4","slide":7,"text":"Forward / Backward Scan 生成速度包络，七次多项式在此基础上生成连续速度曲线。","textPreview":"Forward / Backward Scan 生成速度包络，七次多项式在此基础上生成连续速度曲线。","textChars":50,"textLines":1,"bbox":[110,565,940,44]}
+{"kind":"textbox","id":"sh/uhsj6twj","slide":7,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/hk32h8va","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/zj6hxd","slide":7,"text":""}
+{"kind":"slide","id":"sl/lr4q8g","slide":8,"title":"多目标优化","textShapes":9}
+{"kind":"textbox","id":"sh/m50zet8r","slide":8,"text":"多目标优化","textPreview":"多目标优化","textChars":5,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/98rip87i","slide":8,"text":"NSGA-II 不寻找单个答案，而是输出可供工艺选择的 Pareto 前沿","textPreview":"NSGA-II 不寻找单个答案，而是输出可供工艺选择的 Pareto 前沿","textChars":37,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/o7ihg3qx","slide":8,"bbox":[72,142,1136,1.5]}
+{"kind":"shape","id":"sh/z290jypg","slide":8,"bbox":[86,185,480,300]}
+{"kind":"textbox","id":"sh/e10zat8v","slide":8,"text":"染色体设计","textPreview":"染色体设计","textChars":5,"textLines":1,"bbox":[116,215,220,34]}
+{"kind":"textbox","id":"sh/14rilo7m","slide":8,"text":"35 个连续变量\n\nx(1:20)：NURBS 权重\nx(21:35)：时间/速度节点倍率","textPreview":"35 个连续变量 |  | x(1:20)：NURBS 权重 | x(21:35)：时间/速度节点倍率","textChars":45,"textLines":4,"bbox":[116,285,370,130]}
+{"kind":"shape","id":"sh/03ihc3q1","slide":8,"bbox":[676,185,480,300]}
+{"kind":"textbox","id":"sh/jyt0vipk","slide":8,"text":"目标函数","textPreview":"目标函数","textChars":4,"textLines":1,"bbox":[706,215,220,34]}
+{"kind":"textbox","id":"sh/yxkjmd8z","slide":8,"text":"F = [ Time, Error, Vibration ]\n\nError 超过阈值时加入罚函数约束","textPreview":"F = [ Time, Error, Vibration ] |  | Error 超过阈值时加入罚函数约束","textChars":50,"textLines":3,"bbox":[706,285,380,130]}
+{"kind":"textbox","id":"sh/ov21s3ip","slide":8,"text":"最终结果不是“唯一最优轨迹”，而是一组在效率、精度和平稳性之间互不支配的候选方案。","textPreview":"最终结果不是“唯一最优轨迹”，而是一组在效率、精度和平稳性之间互不支配的候选方案。","textChars":41,"textLines":1,"bbox":[110,535,980,52]}
+{"kind":"textbox","id":"sh/9wb218za","slide":8,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/mt0jqt0z","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/lr4q8g","slide":8,"text":""}
+{"kind":"slide","id":"sl/o7n13x","slide":9,"title":"约束处理","textShapes":10}
+{"kind":"textbox","id":"sh/u5wzi18n","slide":9,"text":"约束处理","textPreview":"约束处理","textChars":4,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/h87ytwry","slide":9,"text":"最大轮廓误差约束让 Pareto 解保持工程可用性","textPreview":"最大轮廓误差约束让 Pareto 解保持工程可用性","textChars":25,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/g7yhkrqd","slide":9,"bbox":[72,142,1136,1.5]}
+{"kind":"textbox","id":"sh/3apgv694","slide":9,"text":"NSGA-II 原框架没有显式约束接口，因此项目采用罚函数法：当轨迹到原始离散点的最大距离超过阈值时，对三个目标同步加罚。","textPreview":"NSGA-II 原框架没有显式约束接口，因此项目采用罚函数法：当轨迹到原始离散点的最大距离超过阈值时，对三个目标同步加罚。","textChars":61,"textLines":1,"bbox":[82,178,1060,62]}
+{"kind":"shape","id":"sh/29gzm18j","slide":9,"bbox":[122,300,360,150]}
+{"kind":"textbox","id":"sh/pw7yxgra","slide":9,"text":"阈值","textPreview":"阈值","textChars":2,"textLines":1,"bbox":[152,325,120,30]}
+{"kind":"textbox","id":"sh/4vyhobqp","slide":9,"text":"max_contour_error","textPreview":"max_contour_error","textChars":17,"textLines":1,"bbox":[152,380,260,30]}
+{"kind":"shape","id":"sh/jelgj290","slide":9,"bbox":[536,300,360,150]}
+{"kind":"textbox","id":"sh/idcfahsf","slide":9,"text":"罚值","textPreview":"罚值","textChars":2,"textLines":1,"bbox":[566,325,120,30]}
+{"kind":"textbox","id":"sh/8rihkr69","slide":9,"text":"penalty ∝ 超限比例","textPreview":"penalty ∝ 超限比例","textChars":14,"textLines":1,"bbox":[566,380,260,30]}
+{"kind":"shape","id":"sh/9sritw7u","slide":9,"bbox":[496,375,24,0]}
+{"kind":"textbox","id":"sh/m50ziho3","slide":9,"text":"导出 constraint_status.csv，记录原始目标值、误差阈值、超限量、罚值和可行性。","textPreview":"导出 constraint_status.csv，记录原始目标值、误差阈值、超限量、罚值和可行性。","textChars":49,"textLines":1,"bbox":[128,520,980,46]}
+{"kind":"textbox","id":"sh/7690rmpo","slide":9,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/wv2hor65","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/o7n13x","slide":9,"text":""}
+{"kind":"slide","id":"sl/rasc2p","slide":10,"title":"结果与可视化","textShapes":9}
+{"kind":"textbox","id":"sh/xsredk76","slide":10,"text":"结果与可视化","textPreview":"结果与可视化","textChars":6,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/ap0fi5of","slide":10,"text":"结果输出支持“先看前沿、再选解导出”","textPreview":"结果输出支持“先看前沿、再选解导出”","textChars":18,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/bq9wbap0","slide":10,"bbox":[72,142,1136,1.5]}
+{"kind":"shape","id":"sh/onyxgf69","slide":10,"bbox":[94,195,480,300]}
+{"kind":"textbox","id":"sh/9o7e9k7u","slide":10,"text":"CSV 数据","textPreview":"CSV 数据","textChars":6,"textLines":1,"bbox":[124,225,160,32]}
+{"kind":"textbox","id":"sh/mlgfe5oj","slide":10,"text":"• pareto_candidates.csv\n• pareto_front.csv\n• selected_solution.csv\n• constraint_status.csv","textPreview":"• pareto_candidates.csv | • pareto_front.csv | • selected_solution.csv | • constraint_status.csv","textChars":90,"textLines":4,"bbox":[124,295,380,140]}
+{"kind":"shape","id":"sh/nmpw7apo","slide":10,"bbox":[706,195,480,300]}
+{"kind":"textbox","id":"sh/0jyxcv6d","slide":10,"text":"图形结果","textPreview":"图形结果","textChars":4,"textLines":1,"bbox":[736,225,180,32]}
+{"kind":"textbox","id":"sh/1k7e507y","slide":10,"text":"• trajectory.png\n• curvature_vs_arc_length.png\n• velocity/acceleration/jerk_vs_time.png\n• xyz_velocity/acceleration/jerk_vs_time.png","textPreview":"• trajectory.png | • curvature_vs_arc_length.png | • velocity/acceleration/jerk_vs_time.png | • xyz_velocity/acceleration/jerk_vs_time.png","textChars":132,"textLines":4,"bbox":[736,295,390,145]}
+{"kind":"textbox","id":"sh/tw3apsbu","slide":10,"text":"答辩展示时可从 Pareto 前沿中选取典型解，比较其时间、误差和振动指标，再展示对应轨迹与运动曲线。","textPreview":"答辩展示时可从 Pareto 前沿中选取典型解，比较其时间、误差和振动指标，再展示对应轨迹与运动曲线。","textChars":51,"textLines":1,"bbox":[110,540,1000,50]}
+{"kind":"textbox","id":"sh/svu9gna9","slide":10,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/7ulsnito","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/rasc2p","slide":10,"text":""}
+{"kind":"slide","id":"sl/cp1nfj","slide":11,"title":"创新与工作量","textShapes":19}
+{"kind":"textbox","id":"sh/q9cjmt0v","slide":11,"text":"创新与工作量","textPreview":"创新与工作量","textChars":6,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/dc32hojm","slide":11,"text":"项目贡献集中在重构、约束建模和工程化输出","textPreview":"项目贡献集中在重构、约束建模和工程化输出","textChars":20,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/sbulo3i1","slide":11,"bbox":[72,142,1136,1.5]}
+{"kind":"textbox","id":"sh/fy5kjy1s","slide":11,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[95,184,60,30]}
+{"kind":"textbox","id":"sh/exw3qt07","slide":11,"text":"模型重构","textPreview":"模型重构","textChars":4,"textLines":1,"bbox":[180,178,170,34]}
+{"kind":"textbox","id":"sh/10n2l8jy","slide":11,"text":"从 SR5 机器人关节空间转为三轴机床 XYZ 轨迹空间","textPreview":"从 SR5 机器人关节空间转为三轴机床 XYZ 轨迹空间","textChars":28,"textLines":1,"bbox":[380,181,720,30]}
+{"kind":"shape","id":"sh/0zels3id","slide":11,"bbox":[92,230,1010,1]}
+{"kind":"textbox","id":"sh/n25kni1o","slide":11,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[95,266,60,30]}
+{"kind":"textbox","id":"sh/21w3ud03","slide":11,"text":"轨迹建模","textPreview":"轨迹建模","textChars":4,"textLines":1,"bbox":[180,260,170,34]}
+{"kind":"textbox","id":"sh/g76x0b61","slide":11,"text":"五次 NURBS 光顺与弧长重参数化解耦","textPreview":"五次 NURBS 光顺与弧长重参数化解耦","textChars":20,"textLines":1,"bbox":[380,263,720,30]}
+{"kind":"shape","id":"sh/h8fetgnm","slide":11,"bbox":[92,312,1010,1]}
+{"kind":"textbox","id":"sh/u5ovy1ov","slide":11,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[95,348,60,30]}
+{"kind":"textbox","id":"sh/v6xwr65g","slide":11,"text":"约束规划","textPreview":"约束规划","textChars":4,"textLines":1,"bbox":[180,342,170,34]}
+{"kind":"textbox","id":"sh/4bqxob6x","slide":11,"text":"速度、加速度、跃度、曲率和轮廓误差共同约束","textPreview":"速度、加速度、跃度、曲率和轮廓误差共同约束","textChars":21,"textLines":1,"bbox":[380,345,720,30]}
+{"kind":"shape","id":"sh/5wzexgni","slide":11,"bbox":[92,394,1010,1]}
+{"kind":"textbox","id":"sh/i98fm1or","slide":11,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[95,430,60,30]}
+{"kind":"textbox","id":"sh/3ahwv65c","slide":11,"text":"多目标决策","textPreview":"多目标决策","textChars":5,"textLines":1,"bbox":[180,424,170,34]}
+{"kind":"textbox","id":"sh/szqxsv69","slide":11,"text":"保留 NSGA-II 框架并输出可选择 Pareto 解","textPreview":"保留 NSGA-II 框架并输出可选择 Pareto 解","textChars":28,"textLines":1,"bbox":[380,427,720,30]}
+{"kind":"shape","id":"sh/d0je10ne","slide":11,"bbox":[92,476,1010,1]}
+{"kind":"textbox","id":"sh/1kv6pwbm","slide":11,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[95,512,60,30]}
+{"kind":"textbox","id":"sh/0jm5wra1","slide":11,"text":"工程输出","textPreview":"工程输出","textChars":4,"textLines":1,"bbox":[180,506,170,34]}
+{"kind":"textbox","id":"sh/fid4nmtg","slide":11,"text":"CSV、图形、候选解和约束状态完整导出","textPreview":"CSV、图形、候选解和约束状态完整导出","textChars":19,"textLines":1,"bbox":[380,509,720,30]}
+{"kind":"shape","id":"sh/ehknuhsv","slide":11,"bbox":[92,558,1010,1]}
+{"kind":"textbox","id":"sh/p8v6twbi","slide":11,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/o7m50bax","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/cp1nfj","slide":11,"text":""}
+{"kind":"slide","id":"sl/myzki4","slide":12,"title":"总结展望","textShapes":12}
+{"kind":"textbox","id":"sh/mtgbm9cj","slide":12,"text":"总结展望","textPreview":"总结展望","textChars":4,"textLines":1,"bbox":[72,38,500,28]}
+{"kind":"textbox","id":"sh/9w7uh4ba","slide":12,"text":"结论：该系统形成了可扩展的三轴轨迹优化平台","textPreview":"结论：该系统形成了可扩展的三轴轨迹优化平台","textChars":21,"textLines":1,"bbox":[72,70,980,58]}
+{"kind":"shape","id":"sh/8vytojup","slide":12,"bbox":[72,142,1136,1.5]}
+{"kind":"textbox","id":"sh/zq5cbuts","slide":12,"text":"本项目完成了从离散路径点到 Pareto 前沿解输出的完整闭环。系统既能评价轨迹精度，又能在速度、加速度、跃度和曲率约束下生成可供选择的加工方案。","textPreview":"本项目完成了从离散路径点到 Pareto 前沿解输出的完整闭环。系统既能评价轨迹精度，又能在速度、加速度、跃度和曲率约束下生成可供选择的加工方案。","textChars":73,"textLines":1,"bbox":[90,180,1040,90]}
+{"kind":"shape","id":"sh/ypwbipcn","slide":12,"bbox":[118,330,310,150]}
+{"kind":"shape","id":"sh/ls7ud4by","slide":12,"bbox":[488,330,310,150]}
+{"kind":"shape","id":"sh/krytkzud","slide":12,"bbox":[858,330,310,150]}
+{"kind":"textbox","id":"sh/jm9cnytc","slide":12,"text":"可扩展","textPreview":"可扩展","textChars":3,"textLines":1,"bbox":[148,365,160,34]}
+{"kind":"textbox","id":"sh/il0vutcr","slide":12,"text":"速度规划、误差约束和优化变量可继续替换","textPreview":"速度规划、误差约束和优化变量可继续替换","textChars":19,"textLines":1,"bbox":[148,415,220,42]}
+{"kind":"textbox","id":"sh/cjihk72t","slide":12,"text":"可验证","textPreview":"可验证","textChars":3,"textLines":1,"bbox":[518,365,160,34]}
+{"kind":"textbox","id":"sh/dkridcje","slide":12,"text":"输出 CSV 与图形支持逐项检查","textPreview":"输出 CSV 与图形支持逐项检查","textChars":16,"textLines":1,"bbox":[518,415,220,42]}
+{"kind":"textbox","id":"sh/qh0zihkn","slide":12,"text":"可决策","textPreview":"可决策","textChars":3,"textLines":1,"bbox":[888,365,160,34]}
+{"kind":"textbox","id":"sh/bi90b218","slide":12,"text":"Pareto 前沿支持按工艺偏好选择解","textPreview":"Pareto 前沿支持按工艺偏好选择解","textChars":19,"textLines":1,"bbox":[888,415,220,42]}
+{"kind":"textbox","id":"sh/ofyhg72h","slide":12,"text":"后续工作可进一步加入机床动力学、加工误差实验验证和更高效的 NURBS 基函数缓存。","textPreview":"后续工作可进一步加入机床动力学、加工误差实验验证和更高效的 NURBS 基函数缓存。","textChars":42,"textLines":1,"bbox":[112,555,1020,40]}
+{"kind":"textbox","id":"sh/pgri9cj2","slide":12,"text":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textPreview":"基于 NURBS 全局光顺、七次速度规划与 NSGA-II 的三轴机床轨迹规划","textChars":39,"textLines":1,"bbox":[72,675,850,24]}
+{"kind":"textbox","id":"sh/2dgzexkr","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1160,675,48,24]}
+{"kind":"notes","id":"nt/myzki4","slide":12,"text":""}
